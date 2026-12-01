@@ -1,12 +1,12 @@
 month,roaster,tier,status,coffee_products,attributes_pending,price_up,price_down,pack_size_change,added,dropped,same_product_change_pct,index,big_drop
-2026-10,Third Wave Coffee,core,fetched,7,0,0,0,0,0,0,0.0,100.0,False
-2026-10,Devans,core,fetched,21,0,0,0,0,0,0,0.0,100.0,False
-2026-10,Blue Tokai,core,fetched,37,0,0,0,0,0,0,0.0,100.0,False
-2026-10,Grey Soul,core,fetched,12,1,0,0,0,1,0,0.0,100.0,False
-2026-10,Kapi Kottai,core,fetched,8,0,0,0,0,0,0,0.0,100.0,False
-2026-10,Araku,core,fetched,5,0,0,0,0,0,1,0.0,100.0,False
-2026-10,Corridor Seven,core,fetched,15,0,0,0,0,0,0,0.0,100.0,False
-2026-10,Black Baza,secondary,fetched,14,0,0,0,0,0,0,0.0,100.0,False
-2026-10,Dope Coffee,secondary,fetched,10,0,0,0,0,1,0,0.0,100.0,False
-2026-10,Bloom,secondary,fetched,25,0,0,0,0,0,0,0.0,100.0,False
-2026-10,Subko,secondary,fetched,7,0,0,0,0,0,0,0.0,100.0,False
+2026-12,Third Wave Coffee,core,fetched,7,0,0,14,0,0,0,-7.45,92.5,False
+2026-12,Devans,core,fetched,21,0,0,0,0,0,0,0.0,100.0,False
+2026-12,Blue Tokai,core,fetched,45,4,0,0,0,8,0,0.0,100.0,False
+2026-12,Grey Soul,core,fetched,13,1,0,0,0,1,0,0.0,100.0,False
+2026-12,Kapi Kottai,core,fetched,8,2,0,0,0,4,4,0.0,100.0,False
+2026-12,Araku,core,fetched,7,2,0,0,0,2,0,0.0,100.0,False
+2026-12,Corridor Seven,core,fetched,12,2,0,0,0,2,5,0.0,100.0,False
+2026-12,Black Baza,secondary,fetched,15,1,0,0,0,2,1,0.0,100.0,False
+2026-12,Dope Coffee,secondary,fetched,7,0,6,0,0,1,4,5.52,105.5,False
+2026-12,Bloom,secondary,fetched,27,4,0,0,0,4,2,0.0,100.0,False
+2026-12,Subko,secondary,fetched,4,1,0,0,0,1,4,0.0,100.0,False

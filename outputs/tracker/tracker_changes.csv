@@ -1,4 +1,66 @@
-roaster,from_month,to_month,change,product_key,product_title,ppg_before,ppg_after
-Araku,2026-09,2026-10,dropped,10165614084416,Monsoon Edit,392.0,
-Dope Coffee,2026-09,2026-10,added,8818273616092,ROARING ROBUSTA,,192.0
-Grey Soul,2026-09,2026-10,added,8917465923781,Jampui Tripura (Light-Med),,399.5
+roaster,from_month,to_month,change,product_key,product_title,ppg_after,ppg_before,grams_before,grams_after,ppg_change_pct
+Araku,2026-10,2026-12,added,15439308816704,Festive Edit 1.26,376.0,,,,
+Araku,2026-10,2026-12,added,15565848183104,Festive Edit 2.26,376.0,,,,
+Black Baza,2026-10,2026-12,added,15385088491702,Anaerobic Naturals,324.0,,,,
+Black Baza,2026-10,2026-12,added,3692128305231,Jumping Ant,254.0,,,,
+Black Baza,2026-10,2026-12,dropped,8872578777270,Supernaturals,,324.0,,,
+Bloom,2026-10,2026-12,added,10414434943162,Riverdale Mossto - Mossto Naturals - Shevaroy Hills - Light Roast,500.0,,,,
+Bloom,2026-10,2026-12,added,10414434975930,Riverdale Purple Fruit - Purple Fruit Naturals - Shevaroy Hills - Light Roast,380.0,,,,
+Bloom,2026-10,2026-12,added,10414435008698,Riverdale Scarlet - Scarlet Co-Ferment - Shevaroy Hills - Light Roast,420.0,,,,
+Bloom,2026-10,2026-12,added,10414435074234,Uchangi Estate - Extended Naturals - Hassan - Light Roast,380.0,,,,
+Bloom,2026-10,2026-12,dropped,6563619406010,Kenny Ji - The Cold Brew Blend,,230.0,,,
+Bloom,2026-10,2026-12,dropped,8455948894394,Salawara Estate - Liberica - Naturals - Sakleshpur - Medium Light Roast,,320.0,,,
+Blue Tokai,2026-10,2026-12,added,15402152230967,SICC – Mooleh Manay Estate,316.0,,,,
+Blue Tokai,2026-10,2026-12,added,15405805076535,Liberica by Salawara Estate,600.0,,,,
+Blue Tokai,2026-10,2026-12,added,15432526692407,Krishnagiri Estate - Light Roast,933.3,,,,
+Blue Tokai,2026-10,2026-12,added,15447414669367,Melkodige Estate,340.0,,,,
+Blue Tokai,2026-10,2026-12,added,6669349519415,Yelnoorkhan Estate,320.0,,,,
+Blue Tokai,2026-10,2026-12,added,6848137658423,Diwali Blend,297.6,,,,
+Blue Tokai,2026-10,2026-12,added,7326021877815,Kuttinkhan Upper Estate,297.6,,,,
+Blue Tokai,2026-10,2026-12,added,7390307090487,Vacuum Shock by Ratnagiri Estate,650.0,,,,
+Corridor Seven,2026-10,2026-12,added,8965436211223,Gungegiri Estate - Lactic Honey,298.0,,,,
+Corridor Seven,2026-10,2026-12,added,9115035664407,St Josephs Naturals,350.0,,,,
+Corridor Seven,2026-10,2026-12,dropped,6781825908759,Barista Forte Blend,,257.0,,,
+Corridor Seven,2026-10,2026-12,dropped,8680985264151,Basankhan Estate,,257.0,,,
+Corridor Seven,2026-10,2026-12,dropped,8907065491479,Decaf,,476.0,,,
+Corridor Seven,2026-10,2026-12,dropped,8945423024151,"Tribal farms from Koraput, Odisii Coffee",,380.0,,,
+Corridor Seven,2026-10,2026-12,dropped,8948735672343,Salawara Estate - Mosto Honey Sun Dried,,350.0,,,
+Dope Coffee,2026-10,2026-12,price_up,3110864257088,MYSORE NUGGETS,274.0,264.0,250.0,250.0,3.8
+Dope Coffee,2026-10,2026-12,price_up,3110865436736,Dark Matter,260.0,248.0,250.0,250.0,4.8
+Dope Coffee,2026-10,2026-12,price_up,3110865829952,POLARIS COLD BREW BLEND,248.0,230.0,250.0,250.0,7.8
+Dope Coffee,2026-10,2026-12,price_up,8818169217244,Buzz Blend,228.0,208.0,250.0,250.0,9.6
+Dope Coffee,2026-10,2026-12,price_up,8818273616092,ROARING ROBUSTA,196.0,192.0,250.0,250.0,2.1
+Dope Coffee,2026-10,2026-12,price_up,8819800998108,VIENNA VORTEX,244.0,232.0,250.0,250.0,5.2
+Dope Coffee,2026-10,2026-12,added,3110863601728,NILGIRI,274.0,,,,
+Dope Coffee,2026-10,2026-12,dropped,3096782471232,KALLEDEVARAPURA ESTATE,,258.0,,,
+Dope Coffee,2026-10,2026-12,dropped,5607574012059,ANDROMEDA,,358.0,,,
+Dope Coffee,2026-10,2026-12,dropped,5650159730843,CRYOSPHERE,,300.0,,,
+Dope Coffee,2026-10,2026-12,dropped,5700178149531,QUASAR,,358.0,,,
+Grey Soul,2026-10,2026-12,added,8402871910597,MOGRA,449.5,,,,
+Kapi Kottai,2026-10,2026-12,added,10329177292962,Shankarābharanam,359.5,,,,
+Kapi Kottai,2026-10,2026-12,added,7311193145506,Hamīrkalyāni,376.0,,,,
+Kapi Kottai,2026-10,2026-12,added,8490971824290,Kurinji,359.5,,,,
+Kapi Kottai,2026-10,2026-12,added,8822316400802,Nātakurinji,480.8,,,,
+Kapi Kottai,2026-10,2026-12,dropped,7550859182242,Mind = Blown,,361.0,,,
+Kapi Kottai,2026-10,2026-12,dropped,8014013464738,Ārabhi,,323.0,,,
+Kapi Kottai,2026-10,2026-12,dropped,8875835523234,Nalinakānti,,480.8,,,
+Kapi Kottai,2026-10,2026-12,dropped,9225829548194,Hamsanādam,,359.5,,,
+Subko,2026-10,2026-12,added,8988215443610,"Riverdale Estate: Yercaud, Tamil Nadu | Mossto | Medium Light Roast",438.0,,,,
+Subko,2026-10,2026-12,dropped,9111264166042,"Project Giri : Kalledevarapura Estate, Karnataka: Thermal Shock (Medium Roast)",,438.0,,,
+Subko,2026-10,2026-12,dropped,9134810267802,"Subcontinental Khandaan : Nepal Flood Relief : Project Everest : Lekali Estate, Taplejung Changray Nepal- Anaerobic Naturals (Medium Roast)",,400.0,,,
+Subko,2026-10,2026-12,dropped,9148787785882,"Project Salawara Bros.: Lot 556, Salawara Estate, Karnataka: Carbonic Maceration HSD, Omniroast (Medium)",,438.0,,,
+Subko,2026-10,2026-12,dropped,9148811673754,"Project Sankalp Garo Hills, Meghalaya (SCA 87): Lot #GS-Traditional Naturals (Medium Roast)",,438.0,,,
+Third Wave Coffee,2026-10,2026-12,price_down,6795616092230,Vienna Roast,248.0,260.0,250.0,250.0,-4.6
+Third Wave Coffee,2026-10,2026-12,price_down,6795616092230,Vienna Roast,234.0,260.0,500.0,500.0,-10.0
+Third Wave Coffee,2026-10,2026-12,price_down,6795616256070,El Diablo,266.0,280.0,250.0,250.0,-5.0
+Third Wave Coffee,2026-10,2026-12,price_down,6795616256070,El Diablo,252.0,280.0,500.0,500.0,-10.0
+Third Wave Coffee,2026-10,2026-12,price_down,6795616387142,Signature South Indian Filter,248.0,260.0,250.0,250.0,-4.6
+Third Wave Coffee,2026-10,2026-12,price_down,6795616387142,Signature South Indian Filter,234.0,260.0,500.0,500.0,-10.0
+Third Wave Coffee,2026-10,2026-12,price_down,6795647483974,French Roast,248.0,260.0,250.0,250.0,-4.6
+Third Wave Coffee,2026-10,2026-12,price_down,6795647483974,French Roast,234.0,260.0,500.0,500.0,-10.0
+Third Wave Coffee,2026-10,2026-12,price_down,6795651973190,Monsoon Malabar,266.0,280.0,250.0,250.0,-5.0
+Third Wave Coffee,2026-10,2026-12,price_down,6795651973190,Monsoon Malabar,252.0,280.0,500.0,500.0,-10.0
+Third Wave Coffee,2026-10,2026-12,price_down,7164334211142,Speciality Single Origin Bababudangiri Region,266.0,280.0,250.0,250.0,-5.0
+Third Wave Coffee,2026-10,2026-12,price_down,7164334211142,Speciality Single Origin Bababudangiri Region,252.0,280.0,500.0,500.0,-10.0
+Third Wave Coffee,2026-10,2026-12,price_down,7164340961350,Speciality Single Origin Chikmagalur Region,266.0,280.0,250.0,250.0,-5.0
+Third Wave Coffee,2026-10,2026-12,price_down,7164340961350,Speciality Single Origin Chikmagalur Region,252.0,280.0,500.0,500.0,-10.0

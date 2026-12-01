@@ -1,2 +1,19 @@
 roaster,product_id,ref,status,is_coffee,is_coffee_confidence,is_coffee_evidence,origin_country,origin_country_confidence,origin_country_evidence,region,region_confidence,region_evidence,estate,estate_confidence,estate_evidence,species,species_confidence,species_evidence,origin_type,origin_type_confidence,origin_type_evidence,process,process_confidence,process_evidence,roast_level,roast_level_confidence,roast_level_evidence,decaf,decaf_confidence,decaf_evidence,flavoured_infused,flavoured_infused_confidence,flavoured_infused_evidence,model,prompt_version,batch_size,attempted_month
-Grey Soul,8917465923781,t0,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,attrs-v2,5,2026-10
+Grey Soul,8917465923781,t0,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,attrs-v2,5,2026-12
+Araku,15439308816704,t1,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,attrs-v2,5,2026-12
+Araku,15565848183104,t2,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,attrs-v2,5,2026-12
+Black Baza,15385088491702,t3,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,attrs-v2,5,2026-12
+Bloom,10414434943162,t4,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,attrs-v2,5,2026-12
+Bloom,10414434975930,t5,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,attrs-v2,5,2026-12
+Bloom,10414435008698,t6,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,attrs-v2,5,2026-12
+Bloom,10414435074234,t7,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,attrs-v2,5,2026-12
+Blue Tokai,15402152230967,t8,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,attrs-v2,5,2026-12
+Blue Tokai,15405805076535,t9,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,attrs-v2,5,2026-12
+Blue Tokai,15429989335095,t10,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,attrs-v2,5,2026-12
+Blue Tokai,15432526692407,t11,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,attrs-v2,5,2026-12
+Blue Tokai,15447414669367,t12,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,attrs-v2,5,2026-12
+Corridor Seven,8965436211223,t13,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,attrs-v2,5,2026-12
+Corridor Seven,9115035664407,t14,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,attrs-v2,5,2026-12
+Kapi Kottai,10329177292962,t15,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,attrs-v2,5,2026-12
+Kapi Kottai,8822316400802,t16,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,attrs-v2,5,2026-12
+Subko,8988215443610,t17,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,attrs-v2,5,2026-12
